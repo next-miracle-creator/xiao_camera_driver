@@ -1,0 +1,5 @@
+string var
+int32 val
+---
+bool success
+string message

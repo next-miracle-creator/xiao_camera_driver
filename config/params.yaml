@@ -1,0 +1,71 @@
+http_camera_node:
+  ros__parameters:
+    # 网络设置
+    camera_ip: "192.168.5.3"
+    stream_port: 81
+    control_port: 80
+    frame_id: "camera_frame"
+    fps: 30
+
+    # 分辨率（使用字符串或数值，推荐字符串）
+    # framesize: "HD"
+    framesize: 'HVGA' 
+    # FRAMESIZE_96X96,    // 96x96
+    # FRAMESIZE_QQVGA,    // 160x120
+    # FRAMESIZE_QCIF,     // 176x144
+    # FRAMESIZE_HQVGA,    // 176x144
+    # FRAMESIZE_240X240,  // 240x240
+    # FRAMESIZE_QVGA,     // 320x240
+    # FRAMESIZE_CIF,      // 400x296
+    # FRAMESIZE_HVGA,     // 480x320
+    # FRAMESIZE_VGA,      // 640x480
+    # FRAMESIZE_SVGA,     // 800x600
+    # FRAMESIZE_XGA,      // 1024x768
+    # FRAMESIZE_HD,       // 1280x720
+    # FRAMESIZE_SXGA,     // 1280x1024
+    # FRAMESIZE_UXGA,     // 1600x1200
+    # FRAMESIZE_FHD,      // 1920x1080
+    # FRAMESIZE_P_HD,     // 720x1280
+    # FRAMESIZE_P_3MP,    // 864x1564 
+    # FRAMESIZE_QXGA,     // 2048x1564
+    # 基本图像调节
+    quality: 15                # 0-63
+    brightness: 0              # -3 ~ 3
+    contrast: 0                # -3 ~ 3
+    saturation: 0              # -4 ~ 4
+    sharpness: 0               # -3 ~ 3
+    denoise: 0                 # 0-8 (0=Auto)
+    ae_level: 0                # 曝光补偿 -5 ~ 5
+    gainceiling: 0             # 0-511
+    special_effect: 0          # 0-6
+
+    # 白平衡
+    awb: true
+    dcw: true
+    awb_gain: true
+    wb_mode: 0                 # 0=Auto, 1=Sunny, 2=Cloudy, 3=Office, 4=Home
+
+    # 曝光
+    aec: true
+    aec_value: 320             # 手动曝光值 0-1536
+    aec2: true                 # 夜间模式
+
+    # 增益
+    agc: true
+    agc_gain: 5                # 0-64 (1x-64x)
+
+    # 图像处理
+    raw_gma: true              # Gamma校正
+    lenc: true                 # 镜头校正
+    hmirror: false             # 水平镜像
+    vflip: false               # 垂直翻转
+    bpc: false                 # 坏点校正
+    wpc: true                  # 白点校正
+    colorbar: false            # 彩条测试
+
+    # LED 补光灯
+    led_intensity: 0           # 0-255
+
+    # 人脸检测/识别
+    face_detect: false
+    face_recognize: false
